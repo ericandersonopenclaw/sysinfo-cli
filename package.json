@@ -1,0 +1,15 @@
+{
+  "name": "sysinfo-cli",
+  "version": "0.1.0",
+  "description": "Quick system information from the CLI",
+  "bin": {
+    "sysinfo": "./sysinfo.js"
+  },
+  "main": "sysinfo.js",
+  "keywords": ["system", "info", "cli", "stats"],
+  "author": "Eric Anderson 🦞",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
